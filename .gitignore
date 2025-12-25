@@ -1,0 +1,30 @@
+# Environment files
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+
+# Large files and datasets
+*.zip
+*.tar.gz
+*.csv
+/data/
+/monitoring/
+/aws/
+/awscliv2.zip
+
+
+# OS files
+.DS_Store
+Thumbs.db
